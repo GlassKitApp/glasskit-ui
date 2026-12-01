@@ -1,7 +1,8 @@
-[Skip to main content](https://www.meta.com/help/ai-glasses/1809764829519902/#mdc-main-content)
+[Skip to main content](https://www.meta.com/help/ai-glasses/1809764829519902/?sid=30c0b439-91e5-45b0-9ecc-38b41e37b792#mdc-main-content)
 # AI glasses release notes
-33 Likes
-Updated:4 days ago
+Summarize the latest updates
+Check features for my glasses
+Explain how to get the updates
 Wondering what's new with AI glasses? Check out our release notes to learn about the latest new features and enhancements we've made to your glasses experience.
 Make sure to [update your glasses](https://www.meta.com/help/ai-glasses/3487248634876136/) and the Meta AI mobile app to the latest version to take advantage of these improvements.
 # November 11, 2026
@@ -256,7 +257,7 @@ These features and improvements will become available starting the week of Augus
 You can now connect your Google and Outlook.com calendars to Meta AI to receive event notifications, create personal events, and find important calendar information just by asking. For example, say "Hey Meta, what time is my first meeting tomorrow morning?" or "Hey Meta, add yoga to my calendar tomorrow at 9 AM." Learn more about [how to connect your calendar](https://www.meta.com/help/ai-glasses/1468274331180316/).
 - This feature is currently available in English in the US and Canada.
 ## Restyle photos with Meta AI
-Say, "Hey Meta, restyle this" on your glasses to take a capture in a surprising style. Meta AI will automatically apply a rotating set of styles to what you see, transforming it into fun results for you to save or share. Learn more about [how to restyle photos](https://www.meta.com/help/ai-glasses/1080562823561076/).
+Say, "Hey Meta, restyle this" on your glasses to take a capture in a surprising style. Meta AI will automatically apply a rotating set of styles to what you see, transforming it into fun results for you to save or share. Learn more about [how to restyle photos](https://www.meta.com/help/ai-glasses/272319252352130/).
 - This feature is currently available in English in the US (excluding TX and IL), Canada, India, Mexico, UAE, and Australia.
 ## Audible voice search expanded availability
 You can now use voice commands to control Audible in all English-speaking regions where both the Audible and Meta AI mobile apps are available. Try saying "Hey Meta, play my audiobook."
@@ -534,12 +535,12 @@ Share
 ## Was this article helpful?
 Yes
 No
-* * *
-### Still need help?
-Tell us what you need support with and we’ll find the best solution for you.
-[Get support](https://www.meta.com/help/support/)
-### Get answers from the community
-If you're having trouble, find answers to your questions from AI Glasses users around the world.
-[Go to community forum](https://communityforums.atmeta.com/ai-glasses-2)
-Try "How do I update my AI glasses firmware?"
-Facebook
+Get support
+Get step-by-step help, fast
+Resolve issues, make changes and get support in real time.
+[Ask Meta AI](https://www.meta.com/help/support/assistant/)
+Contact Meta Store Support
+Get personalized help from a member of our customer support team.
+[Contact support](https://www.meta.com/help/support/)
+Ask Meta support assistant a question
+Browse
